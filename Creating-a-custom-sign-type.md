@@ -1,4 +1,4 @@
-*(An example of implementing a custom sign type can be found in the [Frame woods testmod](https://github.com/moddingplayground/frame-fabric/blob/1.19/frame-woods/frame-woods-v0/src/testmod/java/net/moddingplayground/frame/test/woods/FrameWoodsTest.java#L23-L31))*
+*(An example of implementing a custom sign type can be found in the [Frame woods testmod](https://github.com/moddingplayground/frame-fabric/blob/1.19/frame-woods-v0/src/testmod/java/net/moddingplayground/frame/test/woods/FrameWoodsTest.java#L23-L31))*
 
 ### prerequisites
 - `frame-woods-v0` for `FrameSignType`
