@@ -18,3 +18,6 @@ Block WALL_SIGN = Registry.register(..., new WallSignBlock(..., TYPE));
 // Failing to do this means that the sign UI will not work, and signs will not render.
 StateRegistry.BLOCK_ENTITY_SUPPORTS.apply(BlockEntityType.SIGN).add(SIGN, WALL_SIGN);
 ```
+
+### assets
+- `(namespace)/textures/entity/signs/(path).png`
