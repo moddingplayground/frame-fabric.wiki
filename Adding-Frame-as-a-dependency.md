@@ -40,6 +40,11 @@ dependencies {
 }
 ```
 
+#### depending on a module
+```gradle
+modImplementation "net.moddingplayground.frame:MODULE-NAME:${MODULE VERSION}"
+```
+
 ### fabric.mod.json
 ```json5
 "depends": {
